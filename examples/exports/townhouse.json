@@ -1,0 +1,46 @@
+{
+  "schema": "archigen.project",
+  "version": 1,
+  "units": "m",
+  "axes": {
+    "up": "Y",
+    "width": "X",
+    "depth": "Z"
+  },
+  "typology": "residential",
+  "type": "townhouse",
+  "width": 9,
+  "depth": 8,
+  "floors": 2,
+  "storeyHeight": 3,
+  "wallThickness": 0.2,
+  "slabThickness": 0.18,
+  "seed": 141,
+  "roof": {
+    "type": "gable",
+    "pitch": 32,
+    "eave": 0.35
+  },
+  "facade": {
+    "windowsPerFloor": 3,
+    "windowWidth": 1.2,
+    "windowHeight": 1.3,
+    "sillHeight": 0.9,
+    "doorWidth": 1,
+    "doorHeight": 2.1,
+    "materialVariation": 0.12,
+    "windowLayout": "balanced"
+  },
+  "materials": {
+    "wall": "#d8d2c4",
+    "roof": "#45515b",
+    "trim": "#f1eee7",
+    "frame": "#35444a",
+    "glass": "#91b8c4",
+    "slab": "#89877f",
+    "door": "#59443b",
+    "metal": "#69777a",
+    "accent": "#82927b",
+    "awning": "#b5a17e"
+  }
+}

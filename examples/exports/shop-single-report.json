@@ -1,0 +1,145 @@
+{
+  "schema": "archigen.geometry-report",
+  "version": 1,
+  "project": {
+    "schema": "archigen.project",
+    "version": 1,
+    "units": "m",
+    "axes": {
+      "up": "Y",
+      "width": "X",
+      "depth": "Z"
+    },
+    "typology": "commercial",
+    "type": "shop-single",
+    "width": 9,
+    "depth": 8,
+    "floors": 1,
+    "storeyHeight": 3,
+    "wallThickness": 0.2,
+    "slabThickness": 0.18,
+    "seed": 141,
+    "roof": {
+      "type": "shed",
+      "pitch": 32,
+      "eave": 0.35
+    },
+    "facade": {
+      "windowsPerFloor": 3,
+      "windowWidth": 1.2,
+      "windowHeight": 1.3,
+      "sillHeight": 0.9,
+      "doorWidth": 1,
+      "doorHeight": 2.1,
+      "materialVariation": 0.12,
+      "windowLayout": "balanced"
+    },
+    "materials": {
+      "wall": "#d8d2c4",
+      "roof": "#45515b",
+      "trim": "#f1eee7",
+      "frame": "#35444a",
+      "glass": "#91b8c4",
+      "slab": "#89877f",
+      "door": "#59443b",
+      "metal": "#69777a",
+      "accent": "#82927b",
+      "awning": "#b5a17e"
+    }
+  },
+  "metrics": {
+    "vertices": 480,
+    "triangles": 240,
+    "primitiveCount": 12,
+    "typedBufferBytes": 18240,
+    "bounds": {
+      "min": [
+        -4.85,
+        -0.18,
+        -4.665
+      ],
+      "max": [
+        4.85,
+        6.0306163567602376,
+        4.35
+      ],
+      "size": [
+        9.7,
+        6.210616356760237,
+        9.015
+      ]
+    },
+    "materials": [
+      "#e7e1d2",
+      "frame",
+      "trim",
+      "glass",
+      "metal",
+      "wall",
+      "slab",
+      "awning",
+      "roof"
+    ],
+    "components": [
+      "facade-wall",
+      "window-frame",
+      "opening-reveal",
+      "window-pane",
+      "storefront-mullion",
+      "rear-wall",
+      "side-wall",
+      "floor-slab",
+      "marquee",
+      "roof-surface",
+      "roof-edge"
+    ],
+    "closedComponents": [
+      "facade-wall",
+      "window-frame",
+      "window-pane",
+      "storefront-mullion",
+      "rear-wall",
+      "side-wall",
+      "floor-slab",
+      "marquee"
+    ],
+    "openComponents": [
+      "opening-reveal",
+      "roof-surface",
+      "roof-edge"
+    ]
+  },
+  "openings": [
+    {
+      "id": "shopfront",
+      "kind": "shopfront",
+      "x": 0,
+      "y": 0.1,
+      "width": 5.94,
+      "height": 2.1
+    }
+  ],
+  "validation": [],
+  "geometryNotes": {
+    "closedComponents": [
+      "facade-wall",
+      "window-frame",
+      "window-pane",
+      "storefront-mullion",
+      "rear-wall",
+      "side-wall",
+      "floor-slab",
+      "marquee"
+    ],
+    "intentionallyOpenComponents": [
+      "opening-reveal",
+      "roof-surface",
+      "roof-edge"
+    ],
+    "scope": "Exterior shell only; no room interiors, structural analysis, BIM compliance, or electrical/physical certification."
+  },
+  "runtime": {
+    "generationTimeMs": 0.4,
+    "glbSizeBytes": 30388
+  }
+}

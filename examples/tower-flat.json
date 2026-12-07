@@ -1,0 +1,9 @@
+{
+  "schema":"archigen.project","version":1,"units":"m",
+  "axes":{"up":"Y","width":"X","depth":"Z"},
+  "typology":"vertical","type":"tower-commercial","width":18,"depth":12,"floors":8,
+  "storeyHeight":3.4,"wallThickness":0.24,"slabThickness":0.2,"seed":1024,
+  "roof":{"type":"flat","pitch":0,"eave":0.6},
+  "facade":{"windowsPerFloor":4,"windowWidth":1.6,"windowHeight":1.7,"sillHeight":0.9,"doorWidth":1.1,"doorHeight":2.2,"materialVariation":0.1},
+  "materials":{"wall":"#ded9ce","roof":"#55656d","trim":"#eee9de","frame":"#36464c","glass":"#8fb6c0","slab":"#85837b"}
+}

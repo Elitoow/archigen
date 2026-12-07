@@ -1,0 +1,9 @@
+{
+  "schema":"archigen.project","version":1,"units":"m",
+  "axes":{"up":"Y","width":"X","depth":"Z"},
+  "typology":"residential","type":"townhouse","width":7.5,"depth":10,"floors":2,
+  "storeyHeight":2.8,"wallThickness":0.2,"slabThickness":0.17,"seed":77,
+  "roof":{"type":"hip","pitch":28,"eave":0.4},
+  "facade":{"windowsPerFloor":2,"windowWidth":1.1,"windowHeight":1.25,"sillHeight":0.85,"doorWidth":0.95,"doorHeight":2.05,"materialVariation":0.15},
+  "materials":{"wall":"#d0c8b9","roof":"#59645f","trim":"#f4eee3","frame":"#3e4945","glass":"#92b6bb","slab":"#8b887e"}
+}

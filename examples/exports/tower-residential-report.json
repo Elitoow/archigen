@@ -1,0 +1,293 @@
+{
+  "schema": "archigen.geometry-report",
+  "version": 1,
+  "project": {
+    "schema": "archigen.project",
+    "version": 1,
+    "units": "m",
+    "axes": {
+      "up": "Y",
+      "width": "X",
+      "depth": "Z"
+    },
+    "typology": "vertical",
+    "type": "tower-residential",
+    "width": 9,
+    "depth": 8,
+    "floors": 6,
+    "storeyHeight": 3,
+    "wallThickness": 0.2,
+    "slabThickness": 0.18,
+    "seed": 141,
+    "roof": {
+      "type": "flat",
+      "pitch": 32,
+      "eave": 0.35
+    },
+    "facade": {
+      "windowsPerFloor": 3,
+      "windowWidth": 1.2,
+      "windowHeight": 1.3,
+      "sillHeight": 0.9,
+      "doorWidth": 1,
+      "doorHeight": 2.1,
+      "materialVariation": 0.12,
+      "windowLayout": "balanced"
+    },
+    "materials": {
+      "wall": "#d8d2c4",
+      "roof": "#45515b",
+      "trim": "#f1eee7",
+      "frame": "#35444a",
+      "glass": "#91b8c4",
+      "slab": "#89877f",
+      "door": "#59443b",
+      "metal": "#69777a",
+      "accent": "#82927b",
+      "awning": "#b5a17e"
+    }
+  },
+  "metrics": {
+    "vertices": 5852,
+    "triangles": 2926,
+    "primitiveCount": 108,
+    "typedBufferBytes": 222376,
+    "bounds": {
+      "min": [
+        -4.85,
+        -0.18,
+        -4.35
+      ],
+      "max": [
+        4.85,
+        18.159999999999997,
+        4.35
+      ],
+      "size": [
+        9.7,
+        18.339999999999996,
+        8.7
+      ]
+    },
+    "materials": [
+      "#d9d3c5",
+      "frame",
+      "trim",
+      "door",
+      "metal",
+      "glass",
+      "wall",
+      "slab",
+      "#e6e0d1",
+      "accent",
+      "#c5bfb3",
+      "#cbc6b8",
+      "#d0cabd",
+      "#ded8c9",
+      "roof"
+    ],
+    "components": [
+      "facade-wall",
+      "door-frame",
+      "opening-reveal",
+      "door-leaf",
+      "door-handle",
+      "window-frame",
+      "window-pane",
+      "window-sill",
+      "rear-wall",
+      "side-wall",
+      "floor-slab",
+      "horizontal-band",
+      "roof-solid"
+    ],
+    "closedComponents": [
+      "facade-wall",
+      "door-frame",
+      "door-leaf",
+      "door-handle",
+      "window-frame",
+      "window-pane",
+      "window-sill",
+      "rear-wall",
+      "side-wall",
+      "floor-slab",
+      "horizontal-band",
+      "roof-solid"
+    ],
+    "openComponents": [
+      "opening-reveal"
+    ]
+  },
+  "openings": [
+    {
+      "id": "entry-door",
+      "kind": "door",
+      "x": -2.5200000000000005,
+      "y": 0,
+      "width": 1,
+      "height": 2.1
+    },
+    {
+      "id": "window-0-2",
+      "kind": "window",
+      "x": -0.1193734948709607,
+      "y": 0.9,
+      "width": 1.2,
+      "height": 1.3
+    },
+    {
+      "id": "window-0-3",
+      "kind": "window",
+      "x": 2.1698494726605713,
+      "y": 0.9,
+      "width": 1.2,
+      "height": 1.3
+    },
+    {
+      "id": "window-1-1",
+      "kind": "window",
+      "x": -2.1392092857230454,
+      "y": 3.9,
+      "width": 1.2,
+      "height": 1.3
+    },
+    {
+      "id": "window-1-2",
+      "kind": "window",
+      "x": -0.08827010435052215,
+      "y": 3.9,
+      "width": 1.2,
+      "height": 1.3
+    },
+    {
+      "id": "window-1-3",
+      "kind": "window",
+      "x": 2.258793280860409,
+      "y": 3.9,
+      "width": 1.2,
+      "height": 1.3
+    },
+    {
+      "id": "window-2-1",
+      "kind": "window",
+      "x": -2.1805623377580194,
+      "y": 6.9,
+      "width": 1.2,
+      "height": 1.3
+    },
+    {
+      "id": "window-2-2",
+      "kind": "window",
+      "x": 0.09867082050070167,
+      "y": 6.9,
+      "width": 1.2,
+      "height": 1.3
+    },
+    {
+      "id": "window-2-3",
+      "kind": "window",
+      "x": 2.2910988687258214,
+      "y": 6.9,
+      "width": 1.2,
+      "height": 1.3
+    },
+    {
+      "id": "window-3-1",
+      "kind": "window",
+      "x": -2.3152508359774946,
+      "y": 9.9,
+      "width": 1.2,
+      "height": 1.3
+    },
+    {
+      "id": "window-3-2",
+      "kind": "window",
+      "x": -0.026605110336095094,
+      "y": 9.9,
+      "width": 1.2,
+      "height": 1.3
+    },
+    {
+      "id": "window-3-3",
+      "kind": "window",
+      "x": 2.1434897249378264,
+      "y": 9.9,
+      "width": 1.2,
+      "height": 1.3
+    },
+    {
+      "id": "window-4-1",
+      "kind": "window",
+      "x": -2.4243247069045903,
+      "y": 12.9,
+      "width": 1.2,
+      "height": 1.3
+    },
+    {
+      "id": "window-4-2",
+      "kind": "window",
+      "x": 0.178995915139094,
+      "y": 12.9,
+      "width": 1.2,
+      "height": 1.3
+    },
+    {
+      "id": "window-4-3",
+      "kind": "window",
+      "x": 2.123949642581865,
+      "y": 12.9,
+      "width": 1.2,
+      "height": 1.3
+    },
+    {
+      "id": "window-5-1",
+      "kind": "window",
+      "x": -2.4144808127358557,
+      "y": 15.9,
+      "width": 1.2,
+      "height": 1.3
+    },
+    {
+      "id": "window-5-2",
+      "kind": "window",
+      "x": -0.1679233275912702,
+      "y": 15.9,
+      "width": 1.2,
+      "height": 1.3
+    },
+    {
+      "id": "window-5-3",
+      "kind": "window",
+      "x": 2.1421494058147075,
+      "y": 15.9,
+      "width": 1.2,
+      "height": 1.3
+    }
+  ],
+  "validation": [],
+  "geometryNotes": {
+    "closedComponents": [
+      "facade-wall",
+      "door-frame",
+      "door-leaf",
+      "door-handle",
+      "window-frame",
+      "window-pane",
+      "window-sill",
+      "rear-wall",
+      "side-wall",
+      "floor-slab",
+      "horizontal-band",
+      "roof-solid"
+    ],
+    "intentionallyOpenComponents": [
+      "opening-reveal"
+    ],
+    "scope": "Exterior shell only; no room interiors, structural analysis, BIM compliance, or electrical/physical certification."
+  },
+  "runtime": {
+    "generationTimeMs": 3.6,
+    "glbSizeBytes": 326280
+  }
+}

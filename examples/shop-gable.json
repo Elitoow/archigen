@@ -1,0 +1,9 @@
+{
+  "schema":"archigen.project","version":1,"units":"m",
+  "axes":{"up":"Y","width":"X","depth":"Z"},
+  "typology":"commercial","type":"shop-single","width":8,"depth":6,"floors":1,
+  "storeyHeight":3.2,"wallThickness":0.18,"slabThickness":0.16,"seed":2026,
+  "roof":{"type":"gable","pitch":24,"eave":0.25},
+  "facade":{"windowsPerFloor":2,"windowWidth":1.1,"windowHeight":1.2,"sillHeight":0.8,"doorWidth":0.9,"doorHeight":2.1,"materialVariation":0.08},
+  "materials":{"wall":"#c9c3b7","roof":"#475b55","trim":"#ece8df","frame":"#31443e","glass":"#82adb2","slab":"#817f77"}
+}
