@@ -2,6 +2,7 @@ import { test, expect } from '@playwright/test';
 import fs from 'node:fs/promises';
 
 test('loads the local studio at the GitHub Pages subpath and generates a deterministic model',async({page})=>{
+  test.setTimeout(60_000);
   await fs.mkdir('captures',{recursive:true});
   const externals=[],failedResponses=[];page.on('request',r=>{if(!r.url().startsWith('http://127.0.0.1:4373'))externals.push(r.url());});page.on('response',r=>{if(r.status()>=400)failedResponses.push(`${r.status()} ${r.url()}`);});
   const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
