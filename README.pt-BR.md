@@ -2,7 +2,7 @@
 
 ArchiGen é um playground experimental privado para geração procedural determinística de exteriores arquitetônicos. Gera malhas editáveis em metros, mostra a edificação em WebGL e exporta GLB, JSON do projeto e relatório geométrico.
 
-> Esta é uma implementação independente preparada para o portfólio PAVI Lab. Os arquivos históricos Architecture Studio/Core foram consultados somente em leitura; nenhum código, modelo ou textura histórica foi copiado para este workspace.
+> Esta é uma implementação independente preparada para o portfólio de Elito Pavi. Os arquivos históricos Architecture Studio/Core foram consultados somente em leitura; nenhum código, modelo ou textura histórica foi copiado para este workspace.
 
 ## Executar localmente
 

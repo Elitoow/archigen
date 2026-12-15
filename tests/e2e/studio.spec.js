@@ -7,7 +7,7 @@ test('loads the local studio at the GitHub Pages subpath and generates a determi
   const externals=[],failedResponses=[];page.on('request',r=>{if(!r.url().startsWith('http://127.0.0.1:4373'))externals.push(r.url());});page.on('response',r=>{if(r.status()>=400)failedResponses.push(`${r.status()} ${r.url()}`);});
   const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
   await page.goto('/archigen/');
-  await expect(page.getByRole('heading',{name:/Shape a building/})).toBeVisible();
+  await expect(page.getByRole('heading',{name:/Configure a building/})).toBeVisible();
   await expect(page.locator('#metric-triangles')).not.toHaveText('—');
   await page.getByRole('button',{name:'Front'}).click();await page.getByRole('button',{name:'Top'}).click();await page.getByRole('button',{name:'3D'}).click();
   await page.getByRole('button',{name:'Wireframe'}).click();await expect(page.getByRole('button',{name:'Wireframe'})).toHaveClass(/selected/);await page.getByRole('button',{name:'Wireframe'}).click();
@@ -38,7 +38,7 @@ test('rejects invalid projects and remains usable on mobile',async({page})=>{
   await page.getByLabel('Typology').selectOption('commercial');
   await expect(page.locator('#model-name')).toHaveText('Street shop');
   await page.getByRole('button',{name:'Switch language'}).click();
-  await expect(page.getByRole('heading',{name:/Modele um edifício/})).toBeVisible();
+  await expect(page.getByRole('heading',{name:/Configure um edifício/})).toBeVisible();
   await expect(page.locator('#model-name')).toHaveText('Loja térrea');
   await expect(page.locator('#viewer canvas')).toBeVisible();
   expect(await page.locator('body').evaluate(el=>el.scrollWidth)).toBeLessThanOrEqual(390);expect(errors).toEqual([]);

@@ -2,7 +2,7 @@
 
 ArchiGen is an experimental browser toolkit for deterministic procedural building exteriors. It generates editable mesh geometry in metres, previews it in WebGL, and exports GLB, project JSON, and geometry reports.
 
-> This is an independent implementation prepared for the PAVI Lab portfolio. Historical Architecture Studio/Core files, code, models, and textures were reviewed read-only and were not copied into this workspace.
+> This is an independent implementation prepared for Elito Pavi's portfolio. Historical Architecture Studio/Core files, code, models, and textures were reviewed read-only and were not copied into this workspace.
 
 ## Run locally
 
