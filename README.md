@@ -1,64 +1,28 @@
-# ArchiGen
+# ArchiGen — EP-06.3 recovery study
 
-ArchiGen is an experimental browser toolkit for deterministic procedural building exteriors. It generates editable mesh geometry in metres, previews it in WebGL, and exports GLB, project JSON, and geometry reports.
+This page summarizes a historical recovery and comparison of procedural architecture work. It distinguishes the P0.7 procedural baseline, the P0.8.2 Golden Sample and the P0.8.3 modular assembly. They are related records, not interchangeable outputs from one generator.
 
-> This is an independent implementation prepared for Elito Pavi's portfolio. Historical Architecture Studio/Core files, code, models, and textures were reviewed read-only and were not copied into this workspace.
+The public ArchiGen browser repository is a separate, independent implementation in JavaScript and Three.js. It is no longer the main presentation on this repository’s landing page and is not evidence of the historical Blender systems described here. Its source and license records remain intact in the repository.
 
-## Run locally
+## Findings recorded in EP-06.3
 
-Requirements: Node.js 20.19+ or 22.12+ and npm. This workspace was exercised with Node 26.13.0 and npm 11.20.0.
+- **P0.7 / EP-02.4:** three recorded GLBs at 7,176, 4,486 and 4,548 triangles.
+- **P0.8.2 Golden Sample:** the corresponding GLB report lists 91,968 triangles, 16 materials and 104,662,464 bytes. This is a detailed reference model, not a procedural generator result.
+- **P0.8.3 modular assembly:** the full modular LOD0 report lists 5,532 triangles, 40 meshes and 25 materials. A separate compact export at 1,840 triangles was the one used in the controlled comparison.
+- **Comparison:** four Blender renders at 1280 × 720 used a shared camera and scene setup. The report selected P0.8.2 as the art reference, retained P0.7 as the procedural baseline, and treated P0.8.3 as a distinct component route.
 
-```sh
-npm ci
-npm test
-npm run dev
-```
+The comparison was visual, not a performance benchmark. P0.7 and P0.8.3 use different geometry and component contracts; an adapter would be needed to connect them. Some P0.8.3 sockets were inferred from bounds. No Beyond Horizon or Unity integration is established.
 
-Open the local URL printed by Vite. To build and verify the GitHub Pages subpath:
+## Role and limitations
 
-```sh
-npm run build
-npm run preview -- --port 4373
-```
+Elito Pavi directed the recovery scope and reference decision, compared the documented generations and prepared the viability record. Historical files were inspected read-only. The available records do not justify claiming authorship of every historical code line or model.
 
-Then open `http://127.0.0.1:4373/archigen/`. `npm run test:e2e` runs the Chromium checks and writes real browser captures under `captures/`.
+This experimental work is not BIM-compliant, structurally validated, construction-ready or certified. Historical imagery and asset rights remain pending. This repository does not distribute the private captures, models, textures, source code or evidence handoff.
 
-## Features present
+Development used AI assistance under owner direction. The public browser toolkit is also an AI-assisted independent implementation; that fact does not make it equivalent to the historical systems.
 
-- Six presets across residential, commercial, and vertical families.
-- Parametric footprint, storey count and height, facade windows and door proportions, four window-composition patterns, roof type/pitch/eaves, ten separately editable material roles, material variation, and repeatable seed.
-- Exterior 3D orbit, front/top views, zoom, and wireframe.
-- Facade openings are omitted from the wall mesh; frames and glazing are separate geometry. Residential entry doors remain open to the ground.
-- Flat, shed, gable, and hip roofs. Rectangular hip roofs use a ridge; square hip roofs converge at an apex.
-- Mesh/primitive, vertex, triangle, material, opening, buffer-size estimate, generation-time, exported-GLB-size and envelope measurements.
-- A reproducible gallery that builds up to four real model variants and applies explicit per-model and aggregate geometry/memory budgets.
-- Local project JSON import/save, binary GLB export, and geometry report export. Browser E2E verifies the downloaded bytes; the independent Khronos glTF Validator checks six generated GLB examples.
-- No runtime network calls, uploads, analytics, or telemetry. Project imports are capped at 1 MiB, normalized against a known schema, and remain in the browser.
+## Links
 
-## Geometry and limits
-
-Coordinates are X width, Y up, Z depth; dimensions are metres. Footprints are centered at the origin. Seed and normalized parameters determine facade placement and mesh buffers.
-
-This is an exterior blockout shell, not a room/interior generator. Wall openings are real gaps in wall geometry. Door frames do not include a bottom sill. Window and shopfront glazing are separate shallow boxes; they are visible panes, not physically validated glazing assemblies. Roof sheets are intentionally open surfaces; gable-end infill and wall boxes are closed solids. Storey slabs are closed solids. Geometry validation checks finite attributes, triangle area, index ranges, normals and UV bounds; it does not prove watertightness of the whole building or physical/structural correctness. The geometry buffer figure is a typed-array estimate, not browser/GPU memory telemetry. Explicit model and gallery budgets reduce excessive allocation but cannot guarantee available memory on every device.
-
-The generator does not provide interiors, BIM compliance, structural analysis, building-code compliance, construction drawings, certified dimensions, or load/material calculations. No building has been validated against a real structure or site. It does not generate simplified LOD meshes and has not been tested for compatibility with Unity, Unreal, Blender, or Beyond Horizon.
-
-## Data format
-
-Project JSON uses schema `archigen.project`, version `1`. See [docs/FORMAT.md](docs/FORMAT.md) and [examples/house-gable.json](examples/house-gable.json). Chromium-generated synthetic JSON, GLB and geometry reports for all six forms are in [examples/exports](examples/exports). Parameters include `units`, fixed `axes`, `typology`, `type`, `width`, `depth`, `floors`, `storeyHeight`, `wallThickness`, `slabThickness`, `seed`, roof parameters, facade parameters, and component colours. Unknown fields are discarded during normalization. Invalid enums, dimensions, incompatible opening heights, unsupported axes, and excessive openings are rejected.
-
-## Development and validation
-
-```sh
-npm test
-npm run build
-npx playwright install chromium
-npm run test:e2e
-```
-
-The automated suite covers geometry and schema invariants, all presets, deterministic variants, roof pitch/eaves/ridge joins, invalid JSON, local import, downloaded GLB/JSON/report bytes, mobile layout, the `/archigen/` subpath, external requests, independent GLB accessor/bounds roundtrip, and Khronos validation. A Windows/Linux CI workflow and a manual GitHub Pages workflow are prepared but have not been run remotely. See [docs/FORMAT.md](docs/FORMAT.md), [docs/GEOMETRY.md](docs/GEOMETRY.md), [docs/PROVENANCE.md](docs/PROVENANCE.md), and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
-## Provenance and licensing
-
-This independent implementation was developed with AI assistance under the project owner's direction. Historical project material was inspected read-only and was not reused. The owner authorized MIT for the project-owned code and synthetic resources with verified provenance; see [LICENSE](LICENSE). Third-party software retains its own licenses and notices in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), including the bundled Three.js MIT text copied to the static distribution. The Khronos validator is a development-only Apache-2.0 prerelease listed in the notices. This is an experimental candidate: remote CI and GitHub Pages have not yet run.
-
+- [Independent browser toolkit repository](https://github.com/Elitoow/archigen)
+- [Elito Pavi’s professional portfolio](https://elitoow.github.io/beyond-systems-portfolio/)
+- [Existing repository provenance and license notes](docs/PROVENANCE.md)
