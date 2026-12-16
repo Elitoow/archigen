@@ -38,3 +38,10 @@ jobs:
         run: npm run test:e2e
       - name: Run geometry and GLB tests
         run: npm test
+      - name: Upload desktop and mobile qualification captures
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: archigen-qualification-${{ matrix.os }}
+          path: reports/qualification
+          if-no-files-found: warn
