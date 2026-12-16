@@ -1,5 +1,11 @@
 # ArchiGen — EP-06.3 recovery study
 
+![P0.7 Procedural LOD0-LOD3](media/archigen/P07_LOD_existing_EP024.png)
+
+![P0.7 Procedural Workshop](media/archigen/P07_workshop_existing_EP024.png)
+
+![EP-06.3 Controlled 4-Way Comparison](media/archigen/controlled_comparison_board.jpg)
+
 This page summarizes a historical recovery and comparison of procedural architecture work. It distinguishes the P0.7 procedural baseline, the P0.8.2 Golden Sample and the P0.8.3 modular assembly. They are related records, not interchangeable outputs from one generator.
 
 The public ArchiGen browser repository is a separate, independent implementation in JavaScript and Three.js. It is no longer the main presentation on this repository’s landing page and is not evidence of the historical Blender systems described here. Its source and license records remain intact in the repository.
