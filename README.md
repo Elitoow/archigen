@@ -17,7 +17,7 @@ The comparison was visual, not a performance benchmark. P0.7 and P0.8.3 use diff
 
 Elito Pavi directed the recovery scope and reference decision, compared the documented generations and prepared the viability record. Historical files were inspected read-only. The available records do not justify claiming authorship of every historical code line or model.
 
-This experimental work is not BIM-compliant, structurally validated, construction-ready or certified. Historical imagery and asset rights remain pending. This repository does not distribute the private captures, models, textures, source code or evidence handoff.
+This experimental work is not BIM-compliant, structurally validated, construction-ready or certified. The gallery includes two existing P0.7 renders authorized by the owner. Their surface maps are the CC0 1.0 materials documented in [media credits](docs/MEDIA_CREDITS.md). This repository does not distribute the model GLBs, texture files, generator source or private evidence handoff. P0.8.2/P0.8.3 imagery remains omitted because scene context has not been cleared for distribution.
 
 Development used AI assistance under owner direction. The public browser toolkit is also an AI-assisted independent implementation; that fact does not make it equivalent to the historical systems.
 
@@ -26,3 +26,6 @@ Development used AI assistance under owner direction. The public browser toolkit
 - [Independent browser toolkit repository](https://github.com/Elitoow/archigen)
 - [Elito Pavi’s professional portfolio](https://elitoow.github.io/beyond-systems-portfolio/)
 - [Existing repository provenance and license notes](docs/PROVENANCE.md)
+- [Gallery image and CC0 material credits](docs/MEDIA_CREDITS.md)
+
+The GitHub Pages deployment workflow is manual. It stages only this case-study page, its stylesheet and the two selected captures.

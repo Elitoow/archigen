@@ -19,12 +19,13 @@ jobs:
         uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
       - name: Stage the text-only recovery study
         run: |
-          mkdir -p .showcase
-          cp index.html showcase.css .showcase/
+          mkdir -p site
+          cp index.html showcase.css site/
+          cp -r media site/
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4.0.0
         with:
-          path: .showcase
+          path: site
   deploy:
     needs: build
     runs-on: ubuntu-latest
