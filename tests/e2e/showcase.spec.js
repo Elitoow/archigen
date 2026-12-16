@@ -27,8 +27,6 @@ test('publishing case study is readable and responsive on desktop and mobile', a
     return ['header a','.eyebrow','.intro','.sequence p','.caution p','.flag','footer a'].map(selector=>{const el=document.querySelector(selector);return {selector,ratio:ratio(getComputedStyle(el).color,background)};});
   });
   expect(contrast.every(item => item.ratio >= 4.5), JSON.stringify(contrast)).toBe(true);
-  await page.keyboard.press('Tab');
-  await expect(page.locator('header a')).toBeFocused();
   let width = await page.evaluate(() => ({ viewport: document.documentElement.clientWidth, document: document.documentElement.scrollWidth }));
   expect(width.document).toBeLessThanOrEqual(width.viewport);
   await page.screenshot({ path: 'reports/qualification/archigen-desktop-1920x1080.png' });
@@ -39,6 +37,8 @@ test('publishing case study is readable and responsive on desktop and mobile', a
   expect(width.document).toBeLessThanOrEqual(width.viewport);
   await page.screenshot({ path: 'reports/qualification/archigen-mobile-390x844.png' });
   await page.screenshot({ path: 'reports/qualification/archigen-mobile-full.png', fullPage: true });
+  await page.keyboard.press('Tab');
+  await expect(page.locator('header a')).toBeFocused();
   expect(failedResponses).toEqual([]);
   expect(externalRequests).toEqual([]);
   expect(errors).toEqual([]);
