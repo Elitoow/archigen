@@ -63,3 +63,10 @@ A suíte cobre esquema e invariantes geométricos, variantes determinísticas, i
 
 Esta implementação independente foi desenvolvida com assistência de IA sob direção do proprietário. Os projetos históricos foram consultados em leitura e não foram reutilizados. O proprietário autorizou MIT para o código próprio e os recursos sintéticos de procedência comprovada; consulte [LICENSE](LICENSE). As dependências de terceiros mantêm suas próprias licenças e avisos em [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), incluindo o texto MIT do Three.js copiado para a distribuição estática. O validador Khronos é uma dependência de desenvolvimento Apache-2.0 prerelease, identificada nos avisos. Esta é uma candidata experimental; CI remoto e GitHub Pages ainda não foram executados.
 
+## Histórico do projeto
+
+- **Publicação:** repositório criado em 2026-12-07.
+- **Linha de origem:** Existem versões e estudos privados anteriores (Architecture Studio P0.6-P0.8); esta edição pública para navegador é uma implementação independente e não os reutilizou. As datas originais não foram verificadas.
+- **Último push verificado:** 2026-12-16. Estado: experimental.
+- **Desenvolvimento e uso de IA:** A maior parte do código foi gerada com assistentes de IA (incluindo Codex, ChatGPT e Claude) sob a direção do autor; algumas partes foram escritas pelo autor. Não se reivindica autoria linha a linha. Contribuição do autor: requisitos, direção técnica, conhecimento do domínio, testes, avaliação de qualidade, integração e decisões.
+- **Limites:** Experimental; limitações e resultados negativos estão documentados.

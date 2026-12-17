@@ -17,3 +17,11 @@ No third-party building models, textures, logos, fonts, remote APIs, or analytic
 ## Current rights status
 
 The owner confirmed development under their direction and authorized redistribution of the project-owned code, presets, procedural models, and synthetic resources whose provenance is established. MIT applies only to those ArchiGen-owned materials, as shown in the root `LICENSE`. Third-party dependencies retain their own terms and notices. The public candidate excludes all historical Architecture Studio/Core/Realism materials and unapproved assets. The repository and static distribution contain the ArchiGen MIT text plus the Three.js notice/license. This remains an experimental release candidate; remote CI, GitHub Pages, and external-engine integration have not been validated.
+
+## Project History
+
+- **Public release:** repository created 2026-12-07.
+- **Lineage:** Earlier private versions and studies (Architecture Studio P0.6-P0.8) exist; this public browser edition is an independent implementation and did not reuse them. Original dates are not verified.
+- **Last verified push:** 2026-12-16. Status: experimental.
+- **Development and AI assistance:** Most code was generated with AI coding assistants (including Codex, ChatGPT and Claude) under the owner's direction; some parts were written by the owner. Line-by-line authorship is not claimed. Owner's contribution: requirements, technical direction, domain knowledge, testing, quality evaluation, integration and decisions.
+- **Limits:** Experimental; limitations and negative results are kept in the docs.
